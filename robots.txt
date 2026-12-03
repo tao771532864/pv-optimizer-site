@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://tao771532864.github.io/pv-optimizer-site/sitemap.xml
