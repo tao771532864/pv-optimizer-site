@@ -1,0 +1,6 @@
+:HL["/pv-optimizer-site/_next/static/chunks/3b0lm0e56uh0d.css","style"]
+:HL["/pv-optimizer-site/_next/static/chunks/1bjmbaadd_w0e.css","style"]
+:HL["/pv-optimizer-site/_next/static/chunks/2jlptbqu4y70x.css","style"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"drivers","h":96,"c":"$Q2"}]]
+0:{"b":"NNxETSqJMRPP-2fAKGp-6","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
